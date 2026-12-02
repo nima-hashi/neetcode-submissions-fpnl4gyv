@@ -131,10 +131,12 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0341-flatten-nested-list-iterator](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/0341-flatten-nested-list-iterator) |
+| [0938-range-sum-of-bst](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/0938-range-sum-of-bst) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0341-flatten-nested-list-iterator](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/0341-flatten-nested-list-iterator) |
+| [0938-range-sum-of-bst](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/0938-range-sum-of-bst) |
 ## Design
 |  |
 | ------- |
@@ -165,4 +167,12 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/0933-number-of-recent-calls) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0938-range-sum-of-bst](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/0938-range-sum-of-bst) |
+## Binary Tree
+|  |
+| ------- |
+| [0938-range-sum-of-bst](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/0938-range-sum-of-bst) |
 <!---LeetCode Topics End-->
