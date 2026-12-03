@@ -80,6 +80,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## String
 |  |
 | ------- |
+| [0079-word-search](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/0079-word-search) |
 | [0224-basic-calculator](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/0224-basic-calculator) |
 | [0316-remove-duplicate-letters](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/0402-remove-k-digits) |
@@ -107,6 +108,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Array
 |  |
 | ------- |
+| [0079-word-search](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/0079-word-search) |
 | [0503-next-greater-element-ii](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/0503-next-greater-element-ii) |
 | [0946-validate-stack-sequences](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/0946-validate-stack-sequences) |
 | [1019-next-greater-node-in-linked-list](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/1019-next-greater-node-in-linked-list) |
@@ -135,6 +137,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/0079-word-search) |
 | [0341-flatten-nested-list-iterator](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/0341-flatten-nested-list-iterator) |
 | [0938-range-sum-of-bst](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/0938-range-sum-of-bst) |
 ## Design
@@ -175,4 +178,12 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0938-range-sum-of-bst](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/0938-range-sum-of-bst) |
+## Backtracking
+|  |
+| ------- |
+| [0079-word-search](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/0079-word-search) |
+## Matrix
+|  |
+| ------- |
+| [0079-word-search](https://github.com/nima-hashi/neetcode-submissions-fpnl4gyv/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
